@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>mobile frame</title>
+<style>html,body{margin:0;background:#fff}iframe{display:block;width:390px;height:6200px;border:0}</style>
+</head><body>
+<iframe id="f" src="A.html"></iframe>
+<script>
+  var v = new URLSearchParams(location.search).get('v') || 'A';
+  document.getElementById('f').src = v + '.html';
+</script>
+</body></html>

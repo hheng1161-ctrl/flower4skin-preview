@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花草植萃 FLOWER 4SKIN｜讓植物香氣陪伴你的日常</title>
+<meta name="description" content="花草植萃 FLOWER 4SKIN：單方與複方純精油、生命靈數與七脈輪探索、芳療課程與專利桌遊。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.9;
+  letter-spacing:.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,calc(100% - 56px));margin-inline:auto}
+.serif{font-family:var(--serif)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:60;background:rgba(247,244,239,.88);
+  backdrop-filter:saturate(140%) blur(12px);-webkit-backdrop-filter:saturate(140%) blur(12px);
+  border-bottom:1px solid rgba(176,137,104,.2)}
+.nav-inner{display:flex;align-items:center;gap:34px;min-height:76px}
+.logo{display:flex;align-items:center;gap:11px;color:var(--forest)}
+.logo svg{width:30px;height:30px}
+.logo span{display:flex;flex-direction:column;line-height:1.15}
+.logo strong{font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:.16em}
+.logo em{font-style:normal;font-size:10.5px;letter-spacing:.26em;color:var(--gold);font-family:var(--latin)}
+.nav-links{display:flex;gap:30px;margin-left:auto}
+.nav-links a{font-size:15px;color:var(--sub);position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);
+  transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.cta-pill{background:var(--forest);color:#F8F6F0;font-size:14.5px;letter-spacing:.06em;
+  padding:11px 22px;border-radius:999px;transition:background .25s ease,transform .25s ease}
+.cta-pill:hover{background:var(--forest-deep);transform:translateY(-1px)}
+.menu-btn{display:none;width:42px;height:42px;border:1px solid rgba(58,90,64,.25);border-radius:10px;
+  background:transparent;position:relative}
+.menu-btn span{position:absolute;left:11px;right:11px;height:1.4px;background:var(--forest);transition:.3s}
+.menu-btn span:first-child{top:16px}.menu-btn span:last-child{top:24px}
+body.menu-open .menu-btn span:first-child{top:20px;transform:rotate(45deg)}
+body.menu-open .menu-btn span:last-child{top:20px;transform:rotate(-45deg)}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;
+  font-family:var(--sans);font-size:16px;letter-spacing:.05em;padding:15px 32px;min-height:52px;
+  transition:background .25s ease,color .25s ease,transform .25s ease,border-color .25s ease}
+.btn-solid{background:var(--forest);color:#F9F7F1}
+.btn-solid:hover{background:var(--forest-deep);transform:translateY(-2px)}
+.btn-line{border:1px solid rgba(58,90,64,.35);color:var(--forest)}
+.btn-line:hover{background:rgba(58,90,64,.06);transform:translateY(-2px)}
+.btn:focus-visible,.cta-pill:focus-visible,.menu-btn:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* SECTION SHELL */
+section{position:relative}
+.eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.34em;color:var(--gold);
+  text-transform:uppercase;margin:0 0 18px}
+.h2{font-family:var(--serif);font-weight:400;color:var(--forest);line-height:1.35;
+  font-size:clamp(30px,3.1vw,44px);margin:0}
+.lead{color:var(--sub);font-size:17px;margin:18px 0 0;max-width:34em}
+
+/* CARDS */
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(44,51,43,.05);
+  transition:transform .35s ease,box-shadow .35s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(44,51,43,.09)}
+.card-media{display:grid;place-items:center;aspect-ratio:1;background:#FBFAF6;padding:22px;overflow:hidden}
+.card-media img{max-height:100%;width:auto;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:20px 22px 22px}
+.card h3{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink);margin:0}
+.latin{font-family:var(--latin);font-style:italic;font-size:14px;color:var(--gold);margin:2px 0 12px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.badge{font-size:12px;letter-spacing:.06em;color:#4A5A4C;background:var(--sage-soft);
+  padding:4px 10px;border-radius:999px}
+.badge-size{background:rgba(176,137,104,.13);color:#8A6A44}
+.card-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(44,51,43,.07);padding-top:14px}
+.price{font-family:var(--latin);font-size:18px;color:var(--ink);letter-spacing:.02em}
+.card-link{font-size:14px;color:var(--forest);border-bottom:1px solid rgba(58,90,64,.3);padding-bottom:2px}
+
+/* FOOTER */
+.footer{background:#232922;color:#D8DCD5;padding:70px 0 34px;margin-top:20px}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:44px;padding-bottom:44px;
+  border-bottom:1px solid rgba(216,220,213,.14)}
+.f-logo{font-family:var(--serif);font-size:22px;color:#F2F1EA;margin:0 0 14px;letter-spacing:.12em}
+.f-logo span{font-family:var(--latin);font-size:12px;letter-spacing:.28em;color:var(--gold);margin-left:10px}
+.f-line{font-size:14px;margin:4px 0;color:#A9B0A6}
+.f-line a{border-bottom:1px solid rgba(169,176,166,.4)}
+.f-h{font-family:var(--latin);font-size:12px;letter-spacing:.26em;color:var(--gold);margin:0 0 14px}
+.footer-col a{display:block;font-size:14.5px;color:#C3C9C0;margin-bottom:9px}
+.footer-col a:hover{color:#F2F1EA}
+.footer-bottom{display:flex;justify-content:space-between;gap:30px;padding-top:26px;flex-wrap:wrap}
+.disclaimer{font-size:12.5px;line-height:1.9;color:#8E968B;max-width:60em;margin:0}
+.copyright{font-size:12.5px;color:#8E968B;margin:0}
+
+/* MOBILE */
+@media (max-width:900px){
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:rgba(247,244,239,.98);
+    flex-direction:column;gap:0;padding:8px 28px 22px;display:none;border-bottom:1px solid rgba(176,137,104,.2)}
+  body.menu-open .nav-links{display:flex}
+  .nav-links a{padding:14px 0;border-bottom:1px solid rgba(44,51,43,.08);font-size:16px}
+  .nav-inner{gap:16px}
+  .cta-pill{margin-left:auto;padding:10px 18px;font-size:13.5px}
+  .menu-btn{display:block}
+  .footer-top{grid-template-columns:1fr;gap:30px}
+  .wrap{width:calc(100% - 40px)}
+}
+
+:root{
+  --bg:#F7F4EF;--alt:#ECEFE8;--ink:#2C332B;--sub:#5C645A;--forest:#3A5A40;--forest-deep:#2D4732;
+  --gold:#B08968;--sage-soft:rgba(169,186,163,.34);
+  --serif:"Noto Serif TC",serif;--sans:"Noto Sans TC",sans-serif;--latin:"Cormorant Garamond",serif;
+}
+/* 現代智慧：工具前置、資料感、模組化 */
+.hero{padding:72px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.2vw,56px);line-height:1.4;
+  color:var(--forest);margin:0 0 20px}
+.hero .lead{font-size:17.5px}
+.hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.hero-panel{background:#fff;border-radius:22px;padding:26px;box-shadow:0 18px 50px rgba(44,51,43,.08)}
+.hero-panel .panel-label{font-family:var(--latin);font-size:12px;letter-spacing:.26em;color:var(--gold);margin:0 0 12px}
+.hero-panel input{width:100%;font-family:var(--sans);font-size:17px;padding:13px 16px;border-radius:12px;
+  border:1px solid rgba(44,51,43,.18);background:#FBFAF6;min-height:52px}
+.hero-panel button{margin-top:12px;width:100%;border:0;border-radius:999px;padding:15px;min-height:52px;
+  background:var(--forest);color:#F9F7F1;font-family:var(--sans);font-size:16px;letter-spacing:.06em;cursor:pointer}
+.hero-panel button:hover{background:var(--forest-deep)}
+.calc-result{display:flex;gap:18px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid rgba(44,51,43,.1)}
+.cr-num{font-family:var(--latin);font-size:56px;line-height:1;color:var(--gold);margin:0}
+.cr-name{font-family:var(--serif);font-size:19px;margin:0 0 4px;color:var(--ink)}
+.cr-desc{font-size:14px;margin:0 0 6px;color:var(--sub)}
+.cr-link{font-size:13px;color:var(--forest);border-bottom:1px solid rgba(58,90,64,.3)}
+.calc-err{color:#9A5B3C;font-size:14px;margin:12px 0 0}
+.calc-fine{font-size:11.5px;color:#8A948A;margin:12px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.stat{background:var(--alt);border-radius:14px;padding:18px 22px}
+.stat b{display:block;font-family:var(--latin);font-size:24px;color:var(--forest);line-height:1.2}
+.stat span{font-size:12.5px;letter-spacing:.1em;color:var(--sub)}
+
+.entries{padding:52px 0 90px}
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.entry{background:#fff;border-radius:18px;padding:32px 28px;box-shadow:0 10px 30px rgba(44,51,43,.05);
+  transition:transform .35s ease,box-shadow .35s ease}
+.entry:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(44,51,43,.09)}
+.entry .idx{font-family:var(--latin);font-size:12.5px;letter-spacing:.24em;color:var(--gold)}
+.entry h3{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--forest);margin:12px 0 8px}
+.entry p{font-size:14.5px;color:var(--sub);margin:0}
+
+.explore{background:var(--forest);color:#EDEFE8;padding:0;margin:0}
+.explore-inner{padding:74px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.explore .h2{color:#F4F2E9}
+.explore .eyebrow{color:var(--gold)}
+.explore p{color:#CFD8CB}
+.explore-steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
+.explore-steps li{display:flex;gap:12px;align-items:baseline;font-size:14.5px;color:#CFD8CB}
+.explore-steps b{font-family:var(--latin);color:var(--gold);font-size:15px}
+.calc{background:rgba(255,255,255,.06);border:1px solid rgba(176,137,104,.4);border-radius:18px;padding:26px}
+.calc label{display:block;font-size:12.5px;letter-spacing:.16em;color:#C9B79C;margin-bottom:10px}
+.calc input{width:100%;font-family:var(--sans);font-size:17px;padding:13px 16px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.94);color:#2C332B;min-height:52px}
+.calc button{margin-top:12px;width:100%;border:0;border-radius:999px;padding:15px;min-height:52px;
+  background:#F4F2E9;color:#2D4732;font-family:var(--sans);font-size:16px;cursor:pointer}
+.calc button:hover{background:#fff}
+
+.picks{padding:92px 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:40px;flex-wrap:wrap}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+
+.why{padding:88px 0;background:var(--alt)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.why-card{background:#fff;border-radius:16px;padding:28px 26px;box-shadow:0 8px 26px rgba(44,51,43,.05);
+  transition:transform .3s ease}
+.why-card:hover{transform:translateY(-3px)}
+.why-card .k{font-family:var(--latin);font-size:12.5px;letter-spacing:.2em;color:var(--gold)}
+.why-card h3{font-family:var(--serif);font-weight:400;font-size:19px;color:var(--forest);margin:10px 0 8px}
+.why-card p{font-size:14.5px;color:var(--sub);margin:0}
+
+.learn{padding:92px 0}
+.learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.learn-card{border-top:2px solid var(--forest);padding-top:20px}
+.learn-card h3{font-family:var(--serif);font-weight:400;font-size:19px;margin:8px 0 8px;color:var(--ink)}
+.learn-card p{margin:0;font-size:14px;color:var(--sub)}
+.learn-card .k{font-family:var(--latin);font-size:12px;letter-spacing:.2em;color:var(--gold)}
+
+.brand{padding:0}
+.brand-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:56px;align-items:center;padding:80px 0}
+.portrait{aspect-ratio:1;border-radius:24px;background:radial-gradient(120% 90% at 40% 20%,#F3F0E6,#E4E8DB);
+  display:grid;place-items:center}
+.portrait .seal{font-family:var(--serif);font-size:20px;letter-spacing:.36em;color:#7A6A4E;
+  writing-mode:vertical-rl;border:1px solid rgba(176,137,104,.5);padding:16px 9px;border-radius:10px}
+.quote{font-family:var(--serif);font-size:clamp(23px,2.3vw,30px);line-height:1.7;color:var(--forest);margin:0 0 18px}
+.brand p.body{color:var(--sub);font-size:16px}
+
+@media (max-width:1024px){
+  .hero-grid,.explore-inner,.why-grid,.brand-grid{grid-template-columns:1fr;gap:40px}
+  .entry-grid,.learn-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:1fr}
+}
+@media (max-width:560px){.grid-4{grid-template-columns:1fr}.btn{width:100%}.hero-actions{flex-direction:column}}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top" aria-label="花草植萃 FLOWER 4SKIN">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 34c0-9 5-14 13-15-1 9-6 14-13 15z" fill="currentColor" opacity=".45"/>
+          <path d="M20 34c0-9-5-14-13-15 1 9 6 14 13 15z" fill="currentColor" opacity=".8"/>
+          <path d="M20 33V15" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          <circle cx="20" cy="10" r="4" fill="currentColor"/>
+        </svg>
+        <span><strong>花草植萃</strong><em>FLOWER 4SKIN</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主選單">
+        <a href="products.html">精油商城</a>
+        <a href="courses.html">芳香學院</a>
+        <a href="#explore">香氣探索</a>
+        <a href="#ritual">AI 芳療與桌遊</a>
+        <a href="#brand">關於我們</a>
+      </nav>
+      <a class="cta-pill" href="#explore">探索我的香氣</a>
+      <button class="menu-btn" id="menuBtn" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Intelligent Wellness</p>
+          <h1>讓植物香氣<br>陪伴你的日常</h1>
+          <p class="lead">從認識精油、探索自己，到學習芳香生活。先算一次，再決定要買哪一瓶。</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#picks">瀏覽精油選品</a>
+            <a class="btn btn-line" href="#learn">看芳香學院</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>20+</b><span>單方純精油</span></div>
+            <div class="stat"><b>21</b><span>生命靈數複方</span></div>
+            <div class="stat"><b>M631508</b><span>專利芳療桌遊</span></div>
+          </div>
+        </div>
+        
+        <div class="hero-panel">
+          <p class="panel-label">Explore · 生命靈數</p>
+          <form id="numeForm">
+            <label for="birth" class="sr-only">生日</label>
+            <input type="date" id="birth" name="birth" min="1900-01-01" max="2026-12-31" required>
+            <button type="submit">算出我的主數</button>
+            <div id="numeOut" aria-live="polite"></div>
+            <p class="calc-fine">計算在你的裝置完成，生日不會上傳。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="entries">
+    <div class="wrap">
+      <div class="entry-grid">
+        <a class="entry" href="#explore"><p class="idx">01 Explore</p><h3>香氣探索</h3><p>生命靈數與七脈輪，用兩個工具找到方向。</p></a>
+        <a class="entry" href="#learn"><p class="idx">02 Academy</p><h3>芳香學院</h3><p>實體與線上課程、團體包場、講師培訓。</p></a>
+        <a class="entry" href="#picks"><p class="idx">03 Shop</p><h3>精油選品</h3><p>單方、複方、套組與配件，導向 ifher31。</p></a>
+      </div>
+    </div>
+  </section>
+    
+  <section class="explore" id="explore">
+    <div class="wrap explore-inner">
+      <div>
+        <p class="eyebrow">Explore</p>
+        <h2 class="h2">你的生日，是一組數字；<br>也是一種氣味的方向。</h2>
+        <ul class="explore-steps">
+          <li><b>01</b>輸入西元生日</li>
+          <li><b>02</b>得到主數與對應色</li>
+          <li><b>03</b>看對應複方與課程</li>
+        </ul>
+      </div>
+      <form class="calc" id="numeForm">
+        <label for="birth">輸入你的生日</label>
+        <input type="date" id="birth" name="birth" min="1900-01-01" max="2026-12-31" required>
+        <button type="submit">算出我的主數</button>
+        <div id="numeOut" aria-live="polite"></div>
+        <p class="calc-fine">計算在你的裝置完成，生日不會上傳。</p>
+      </form>
+    </div>
+  </section>
+    
+  <section class="picks" id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Oils</p>
+          <h2 class="h2">本月推薦</h2>
+        </div>
+        <a class="card-link" href="https://www.ifher31.com/" target="_blank" rel="noopener">在商城看全部 →</a>
+      </div>
+      <div class="grid-4">
+      <article class="card">
+        <a class="card-media" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/64663/corporation/tc53933" target="_blank" rel="noopener">
+          <img src="assets/products/64663-cut.png" alt="真正薰衣草 10ml" loading="lazy">
+        </a>
+        <div class="card-body">
+          <h3>真正薰衣草</h3>
+          <p class="latin">Lavandula angustifolia</p>
+          <div class="badges"><span class="badge">法國</span><span class="badge">花頂部</span><span class="badge">蒸餾法</span><span class="badge badge-size">10ml</span></div>
+          <div class="card-foot">
+            <span class="price">NT$ 490</span>
+            <a class="card-link" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/64663/corporation/tc53933" target="_blank" rel="noopener">前往選購</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <a class="card-media" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/64674/corporation/tc53933" target="_blank" rel="noopener">
+          <img src="assets/products/64674-cut.png" alt="茶樹 10ml" loading="lazy">
+        </a>
+        <div class="card-body">
+          <h3>茶樹</h3>
+          <p class="latin">Melaleuca alternifolia</p>
+          <div class="badges"><span class="badge">澳洲</span><span class="badge">葉</span><span class="badge">蒸餾法</span><span class="badge badge-size">10ml</span></div>
+          <div class="card-foot">
+            <span class="price">NT$ 420</span>
+            <a class="card-link" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/64674/corporation/tc53933" target="_blank" rel="noopener">前往選購</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <a class="card-media" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/65137/corporation/tc53933" target="_blank" rel="noopener">
+          <img src="assets/products/65137-cut.png" alt="橙花複方 10ml" loading="lazy">
+        </a>
+        <div class="card-body">
+          <h3>橙花複方</h3>
+          <p class="latin">Neroli Blend</p>
+          <div class="badges"><span class="badge">複方</span><span class="badge">蒸餾法</span><span class="badge badge-size">10ml</span></div>
+          <div class="card-foot">
+            <span class="price">NT$ 860</span>
+            <a class="card-link" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/65137/corporation/tc53933" target="_blank" rel="noopener">前往選購</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <a class="card-media" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/64669/corporation/tc53933" target="_blank" rel="noopener">
+          <img src="assets/products/64669-cut.png" alt="薄荷 10ml" loading="lazy">
+        </a>
+        <div class="card-body">
+          <h3>薄荷</h3>
+          <p class="latin">Mentha piperita</p>
+          <div class="badges"><span class="badge">印度</span><span class="badge">葉</span><span class="badge">蒸餾法</span><span class="badge badge-size">10ml</span></div>
+          <div class="card-foot">
+            <span class="price">NT$ 390</span>
+            <a class="card-link" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/64669/corporation/tc53933" target="_blank" rel="noopener">前往選購</a>
+          </div>
+        </div>
+      </article></div>
+    </div>
+  </section>
+    
+  <section class="why" id="ritual">
+    <div class="wrap">
+      <p class="eyebrow">Why Flower 4Skin</p>
+      <h2 class="h2" style="margin-bottom:36px">把「這是什麼」說清楚</h2>
+      <div class="why-grid">
+        <div class="why-card"><p class="k">01</p><h3>標示透明</h3><p>學名、產地、部位、萃取法，四項齊備才上架。</p></div>
+        <div class="why-card"><p class="k">02</p><h3>專利與研究</h3><p>芳療桌遊 M631508 與 AI 輔助芳療研究。</p></div>
+        <div class="why-card"><p class="k">03</p><h3>用語節制</h3><p>不宣稱療效；醫療問題請交給醫師。</p></div>
+        <div class="why-card"><p class="k">04</p><h3>在地服務</h3><p>台中沙鹿門市試聞、自取與一對一諮詢。</p></div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="learn" id="learn">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Academy & Journal</p><h2 class="h2">學會用，比買得多重要</h2></div></div>
+      <div class="learn-grid">
+        <div class="learn-card"><p class="k">Course</p><h3>精油基礎：從標示看懂一瓶油</h3><p>四小時打好底，含三支單方教材。</p></div>
+        <div class="learn-card"><p class="k">Course</p><h3>居家芳香應用</h3><p>擴香濃度的拿捏、按摩油調配、換季用法。</p></div>
+        <div class="learn-card"><p class="k">Journal</p><h3>精油怎麼稀釋？四種用法與滴數</h3><p>薰香 8–10 滴、泡澡 9–12 滴、按摩 6 滴。</p></div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="brand" id="brand">
+    <div class="wrap brand-grid">
+      <div class="portrait"><span class="seal">紫金荷</span></div>
+      <div>
+        <p class="eyebrow">Founder</p>
+        <p class="quote">「我們不談奇蹟，只談一瓶油裡有什麼。」</p>
+        <p class="body">紫金荷是花草植萃的起點：從芳療教學、精油配方，到專利桌遊與研究。
+          品牌以「純粹、安心、日常陪伴」為核心，把植物的學問做成可以每天使用的東西。</p>
+        <p class="body">益福和生醫科技股份有限公司　統編 53127816</p>
+      </div>
+    </div>
+  </section>
+  </main>
+  
+  <footer class="footer">
+    <div class="wrap footer-top">
+      <div class="footer-brand">
+        <p class="f-logo">花草植萃 <span>FLOWER 4SKIN</span></p>
+        <p class="f-line">益福和生醫科技股份有限公司　統編 53127816</p>
+        <p class="f-line">433 臺中市沙鹿區鹿寮里錦華街13號1樓</p>
+        <p class="f-line"><a href="tel:+886426627278">04-2662-7278</a>　<a href="https://line.me/R/ti/p/@ifher31" target="_blank" rel="noopener">LINE @ifher31</a></p>
+      </div>
+      <div class="footer-col">
+        <p class="f-h">探索</p>
+        <a href="#explore">生命靈數</a>
+        <a href="#explore">七脈輪</a>
+        <a href="products.html">精油選品</a>
+      </div>
+      <div class="footer-col">
+        <p class="f-h">品牌</p>
+        <a href="#brand">關於花草植萃</a>
+        <a href="#ritual">專利芳療桌遊</a>
+        <a href="#journal">芳香誌</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p class="disclaimer">本網站內容為生活風格與文化參考，不構成醫療建議。精油為高濃度產品，除薰香外請稀釋後使用；
+        孕婦、慢性疾病者請先諮詢醫師。生命靈數與七脈輪為文化探索工具，非醫療或心理診斷。</p>
+      <p class="copyright">© 2026 益福和生醫科技股份有限公司</p>
+    </div>
+  </footer>
+
+<script>
+(function () {
+  var N = {"1": ["開創數", "自信、獨立、積極，習慣先站出來。", 84755], "2": ["協調數", "溫和、善於合作，能讓氣氛緩下來。", 84756], "3": ["創意數", "反應快、好奇、學東西很快。", 84757], "4": ["執著數", "務實、有計畫，說到做到。", 84758], "5": ["自由數", "愛自由、包容力強，適應力好。", 84759], "6": ["開懷數", "有愛心、感受力強，樂於照顧人。", 84763], "7": ["真理數", "善分析、專注，喜歡把事情想清楚。", 84772], "8": ["理財數", "務實、有企圖心，對數字敏銳。", 84773], "9": ["智慧數", "有智慧、求知慾強，願意服務。", 84774]};
+  var form = document.getElementById('numeForm');
+  if (!form) return;
+  var input = document.getElementById('birth');
+  var out = document.getElementById('numeOut');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = input.value;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) { out.innerHTML = '<p class="calc-err">請選擇完整的西元生日。</p>'; return; }
+    var y = Number(v.slice(0, 4));
+    if (y < 1900 || y > 2026) { out.innerHTML = '<p class="calc-err">年份請填 1900–2026。</p>'; return; }
+    var digits = v.replace(/-/g, '').split('').map(Number);
+    var total = digits.reduce(function (a, b) { return a + b; }, 0);
+    var n = total, masters = [];
+    while (n > 9) {
+      if ([11, 22, 33].indexOf(n) > -1) masters.push(n);
+      n = String(n).split('').reduce(function (a, c) { return a + Number(c); }, 0);
+    }
+    var d = N[n];
+    out.innerHTML = '<div class="calc-result">' +
+      '<p class="cr-num">' + n + '</p>' +
+      '<div class="cr-txt"><p class="cr-name">' + d[0] + (masters.length ? '（' + masters[0] + '）' : '') + '</p>' +
+      '<p class="cr-desc">' + d[1] + '</p>' +
+      '<a class="cr-link" target="_blank" rel="noopener" href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/' + d[2] + '/corporation/tc53933">看看 ' + n + ' 號複方精油 →</a></div></div>';
+  });
+})();
+</script>
+<script>
+document.getElementById('menuBtn').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+document.querySelectorAll('.nav-links a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+var io = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+</script>
+</body>
+</html>

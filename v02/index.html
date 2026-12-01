@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花草植萃 FLOWER 4SKIN｜v0.2 首頁設計提案（A／B／C）</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F4EF;--alt:#EDF0EA;--ink:#2C332B;--sub:#5C645A;--forest:#3A5A40;--gold:#B08968;
+  --serif:"Noto Serif TC",serif;--sans:"Noto Sans TC",sans-serif;--latin:"Cormorant Garamond",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.9}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,calc(100% - 56px));margin-inline:auto}
+.eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;margin:0 0 16px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.6vw,46px);line-height:1.4;color:var(--forest);margin:0 0 18px}
+h2{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--forest);margin:0 0 14px}
+.lead{color:var(--sub);max-width:40em;margin:0}
+header.top{padding:76px 0 40px;border-bottom:1px solid rgba(44,51,43,.12)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:56px 0}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 12px 34px rgba(44,51,43,.06);
+  display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 48px rgba(44,51,43,.1)}
+.card .shot{aspect-ratio:3/4;overflow:hidden;background:var(--alt)}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.card .body{padding:22px 24px 26px}
+.card .tagline{font-family:var(--latin);font-size:12.5px;letter-spacing:.24em;color:var(--gold)}
+.card h3{font-family:var(--serif);font-weight:400;font-size:21px;margin:8px 0 10px;color:var(--ink)}
+.card p{font-size:14.5px;color:var(--sub);margin:0 0 14px}
+.card .links{display:flex;gap:14px;margin-top:auto;font-size:14px}
+.card .links a{border-bottom:1px solid rgba(58,90,64,.35);padding-bottom:2px;color:var(--forest)}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:15px}
+th,td{text-align:left;padding:13px 14px;border-bottom:1px solid rgba(44,51,43,.1);vertical-align:top}
+th{font-weight:500;color:var(--forest);font-size:13.5px;letter-spacing:.06em}
+.swatches{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 0}
+.sw{width:104px}
+.sw i{display:block;height:64px;border-radius:10px;border:1px solid rgba(44,51,43,.08)}
+.sw span{display:block;font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.5}
+section.block{padding:56px 0;border-bottom:1px solid rgba(44,51,43,.1)}
+.note{background:var(--alt);border-radius:16px;padding:26px 30px;margin-top:22px}
+.note p{margin:0 0 10px;font-size:15px;color:var(--sub)}
+.note p:last-child{margin:0}
+ul.clean{margin:10px 0 0;padding-left:20px;color:var(--sub);font-size:15px}
+ul.clean li{margin-bottom:7px}
+footer{padding:44px 0 60px;color:#7A847A;font-size:13px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}.wrap{width:calc(100% - 40px)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Flower 4Skin · Homepage Concepts</p>
+    <h1>三款首頁，選一個方向。</h1>
+    <p class="lead">依《v0.2 品牌視覺改版指令》重做首頁。三案共用同一套色彩、字體、導覽與免責規範，
+      差別在氣質與節奏：A 偏精品、B 偏編輯、C 偏工具。功能與資料完全保留（生命靈數可算、商品連 ifer31）。</p>
+  </div>
+</header>
+
+<section class="wrap cards">
+  <article class="card">
+    <div class="shot"><img src="A-desktop.png" alt="A 案：輕奢植物精品風"></div>
+    <div class="body">
+      <p class="tagline">Concept A</p>
+      <h3>輕奢植物精品</h3>
+      <p>拱門主視覺、大量留白、深綠探索橫幅。最接近 Aesop 的安靜感，品牌質感最強。</p>
+      <div class="links"><a href="A.html">看桌機版</a><a href="A-mobile.png">看手機版</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <div class="shot"><img src="B-desktop.png" alt="B 案：法式自然芳療風"></div>
+    <div class="body">
+      <p class="tagline">Concept B</p>
+      <h3>法式自然芳療</h3>
+      <p>細線分隔、標本式排版、雙欄編輯感。像一本植物誌，文字閱讀最舒服。</p>
+      <div class="links"><a href="B.html">看桌機版</a><a href="B-mobile.png">看手機版</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <div class="shot"><img src="C-desktop.png" alt="C 案：現代智慧芳療風"></div>
+    <div class="body">
+      <p class="tagline">Concept C</p>
+      <h3>現代智慧芳療</h3>
+      <p>首屏即放計算工具、數據徽章、模組化卡片。最像健康生活 App，轉換動線最短。</p>
+      <div class="links"><a href="C.html">看桌機版</a><a href="C-mobile.png">看手機版</a></div>
+    </div>
+  </article>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>三案比較</h2>
+    <table>
+      <tr><th style="width:16%">項目</th><th>A 輕奢精品</th><th>B 法式自然</th><th>C 現代智慧</th></tr>
+      <tr><td>第一眼氣質</td><td>安靜、精品、距離感</td><td>知性、紙感、可閱讀</td><td>明亮、工具感、效率</td></tr>
+      <tr><td>適合客群</td><td>重視質感與送禮</td><td>喜歡閱讀、想學芳療</td><td>先想解決問題、再買</td></tr>
+      <tr><td>轉換動線</td><td>中（先感受品牌）</td><td>中偏慢（先讀內容）</td><td>快（首屏就能算）</td></tr>
+      <tr><td>內容承載</td><td>少而精</td><td>最多</td><td>中等，模組化</td></tr>
+      <tr><td>製作成本</td><td>中（需攝影）</td><td>低（以排版取勝）</td><td>中（需設計系統）</td></tr>
+      <tr><td>風險</td><td>沒有好照片會顯得空</td><td>文字多，手機易長</td><td>容易像 App，少了香氣感</td></tr>
+    </table>
+    <div class="note">
+      <p><strong>我的建議：A 為主，C 的工具借進來。</strong></p>
+      <p>品牌轉型第一年最需要的是「看起來值得信任」，A 的氣質最接近這個目標；但 C 把計算工具放在首屏、
+        讓訪客不用跳頁就能體驗，這一點對導購最有效。折衷做法：採 A 的版面與攝影語言，
+        把生命靈數的輸入框直接嵌在首屏右側（A 案已預留位置，換圖即可）。</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>共同規格（三案一致）</h2>
+    <div class="swatches">
+      <div class="sw"><i style="background:#F7F4EF"></i><span>#F7F4EF<br>亞麻米白</span></div>
+      <div class="sw"><i style="background:#EDF0EA"></i><span>#EDF0EA<br>淡鼠尾草</span></div>
+      <div class="sw"><i style="background:#3A5A40"></i><span>#3A5A40<br>深森林綠</span></div>
+      <div class="sw"><i style="background:#2C332B"></i><span>#2C332B<br>橄欖炭黑</span></div>
+      <div class="sw"><i style="background:#B08968"></i><span>#B08968<br>琥珀柔霧金</span></div>
+      <div class="sw"><i style="background:#232922"></i><span>#232922<br>頁尾深色</span></div>
+    </div>
+    <ul class="clean">
+      <li>字體：Noto Serif TC（標題／引句）、Noto Sans TC（內文／按鈕）、Cormorant Garamond（英文與拉丁學名）。</li>
+      <li>導覽五項：精油商城、芳香學院、香氣探索、AI 芳療與桌遊、關於我們；右側單一膠囊 CTA「探索我的香氣」。</li>
+      <li>已移除所有內部備註（示意稿、籌備中、資料來源等），網站呈現正式完成度。</li>
+      <li>頁尾保留公司全名、統編、地址、電話、LINE 與非醫療建議免責聲明。</li>
+      <li>生命靈數為前端即時計算，不上傳；結果僅顯示主數與對應複方，完整版仍在 numerology.html。</li>
+      <li>手機斷點 900px／560px；按鈕高度 ≥ 52px、內文 17px，維持 45 歲以上可讀性。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" style="border-bottom:0">
+  <div class="wrap">
+    <h2>攝影素材需求清單</h2>
+    <p class="lead">三案都留了放照片的位置。目前以商品去背圖與色塊代替，正式版需要以下素材：</p>
+    <ul class="clean">
+      <li><strong>主視覺 1 張</strong>：直式 4:5（至少 1600×2000）。自然光、木桌或亞麻布、單瓶精油與植物枝葉，淺景深。</li>
+      <li><strong>系列橫圖 3 張</strong>：16:9。蒸餾／萃取過程、聞香動作、課程或桌遊現場（不露臉可）。</li>
+      <li><strong>商品情境 8–12 張</strong>：1:1。每支主打油一張，含包裝與植物原料。</li>
+      <li><strong>創辦人肖像 1 張</strong>：4:5，自然光、半身、不看鏡頭亦可。</li>
+      <li><strong>門市空間 2 張</strong>：橫式，貨架與試聞區。</li>
+      <li>規範：不得使用他站照片；人物需簽肖像同意；成品保留原始檔（至少 3000px 長邊）。</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>花草植萃 FLOWER 4SKIN · 益福和生醫科技股份有限公司 · 統編 53127816</p>
+  <p>本頁為設計提案，非正式網站；商品資料取自 ifher31 商城。</p>
+</footer>
+
+</body>
+</html>
