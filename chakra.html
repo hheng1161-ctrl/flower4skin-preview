@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七脈輪自我探索｜花草植萃 FLOWER 4SKIN</title>
+<meta name="description" content="28 題、約 3 分鐘的七脈輪自我探索。看看此刻哪一個脈輪需要多一點關注，並找到對應的複方精油。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://flower4skin.com/chakra.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="花草植萃 FLOWER 4SKIN">
+<meta property="og:title" content="七脈輪自我探索｜花草植萃 FLOWER 4SKIN">
+<meta property="og:description" content="28 題、約 3 分鐘的七脈輪自我探索。看看此刻哪一個脈輪需要多一點關注，並找到對應的複方精油。">
+<meta property="og:url" content="https://flower4skin.com/chakra.html">
+<meta property="og:image" content="https://flower4skin.com/og-image.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<div class="proto-bar" role="note">
+  <span>設計示意稿 v0.1</span><span>·</span>
+  <span>28 題題庫為草案，需經公司審核後上線</span>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="花草植萃 FLOWER 4SKIN 首頁">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 34c0-9 5-14 13-15-1 9-6 14-13 15z" fill="#A9BAA3"/>
+        <path d="M20 34c0-9-5-14-13-15 1 9 6 14 13 15z" fill="#264B3D" opacity=".8"/>
+        <path d="M20 33V15" stroke="#264B3D" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="20" cy="10" r="4.2" fill="#B79B67"/>
+      </svg>
+      <span class="brand-text"><strong>花草植萃</strong><em>FLOWER 4SKIN</em></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主選單">
+      <a href="index.html">首頁</a>
+      <a href="courses.html">芳香學院</a>
+      <a href="numerology.html">芳香探索</a>
+      <a href="products.html">精油商城</a>
+      <a href="experience.html">AI 芳療與桌遊</a>
+      <a href="journal.html">知識庫</a>
+      <a href="partners.html">專業合作</a>
+      <a href="about.html">關於我們</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="numerology.html">生命靈數</a>
+      <a class="btn btn-solid" href="https://www.ifher31.com/" target="_blank" rel="noopener">前往商城</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="開啟選單">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 開始頁 -->
+  <section class="chakra-intro" id="intro">
+    <div class="wrap">
+      <p class="eyebrow">芳香探索 ・ 七脈輪</p>
+      <h1 class="nume-title">最近的你，<br>哪一個脈輪比較累？</h1>
+      <p class="nume-lede">28 題、大約 3 分鐘。沒有標準答案，也不必想太久——第一反應通常最接近現在的你。
+        作答內容不會上傳、不會儲存。</p>
+
+      <div class="chakra-legend" id="chakraLegend"></div>
+
+      <div class="chakra-start">
+        <button class="btn btn-solid btn-lg" id="startBtn">開始測驗</button>
+        <p class="hint">本測驗為自我覺察與文化參考，不是心理或醫療診斷。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作答 -->
+  <section class="quiz" id="quiz" hidden>
+    <div class="wrap quiz-inner">
+      <div class="quiz-top">
+        <p class="quiz-step" id="quizStep">第 1 題 / 28</p>
+        <div class="quiz-bar"><span id="quizBar"></span></div>
+      </div>
+
+      <p class="quiz-chakra" id="quizChakra">海底輪</p>
+      <h2 class="quiz-q" id="quizQ">—</h2>
+
+      <div class="quiz-options" id="quizOptions" role="radiogroup" aria-labelledby="quizQ"></div>
+
+      <div class="quiz-nav">
+        <button class="btn btn-ghost" id="prevBtn" type="button">上一題</button>
+        <button class="btn btn-solid" id="nextBtn" type="button" disabled>下一題</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 結果 -->
+  <section class="chakra-result" id="result" hidden>
+    <div class="wrap">
+      <div class="result-head">
+        <p class="eyebrow">你的七輪能量分佈</p>
+        <h2 class="result-title" id="resultTitle">—</h2>
+      </div>
+
+      <div class="result-grid">
+        <article class="grid-card radar-card">
+          <div id="radarWrap"></div>
+          <p class="grid-note">分數以 0–100 呈現，代表「此刻的相對狀態」，不是能力高低。</p>
+        </article>
+
+        <article class="num-card">
+          <p class="num-label">優先關注</p>
+          <h3 class="num-name" id="focusName">—</h3>
+          <p class="focus-sub" id="focusSub">—</p>
+          <ul class="num-traits" id="focusTips"></ul>
+          <div class="num-product">
+            <p class="num-product-label">對應精油</p>
+            <a class="num-product-link" id="focusProduct" href="#" target="_blank" rel="noopener">—</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="lines-block">
+        <h3 class="lines-title">七輪分數</h3>
+        <ul class="chakra-scores" id="chakraScores"></ul>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn btn-ghost" id="againBtn" type="button">重新測驗</button>
+        <a class="btn btn-solid" href="products.html">看全部對應精油</a>
+      </div>
+      <p class="fine result-fine">本測驗為自我覺察與文化參考，不構成心理或醫療診斷；
+        若持續感到不適，請尋求專業協助。精油除薰香外請稀釋後使用。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">花草植萃 <span>FLOWER 4SKIN</span></p>
+      <p class="footer-note">益福和生醫科技股份有限公司 ・ 統編 53127816<br>
+        433 臺中市沙鹿區鹿寮里錦華街13號1樓</p>
+    </div>
+    <nav class="footer-nav" aria-label="頁尾選單">
+      <a href="products.html">精油商城</a>
+      <a href="courses.html">芳香學院</a>
+      <a href="numerology.html">芳香探索</a>
+      <a href="experience.html">AI 芳療與桌遊</a>
+      <a href="partners.html">專業合作</a>
+      <a href="about.html">關於我們</a>
+    </nav>
+    <div class="footer-legal">
+      <a href="privacy.html">隱私權政策</a>
+      <a href="terms.html">使用與免責聲明</a>
+      <p class="fine">© 2026 益福和生醫科技股份有限公司</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="chakra.js"></script>
+</body>
+</html>
+

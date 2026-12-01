@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生命靈數計算器｜花草植萃 FLOWER 4SKIN</title>
+<meta name="description" content="輸入生日，算出你的生命靈數主數與九宮格連線，對應花草植萃的 21 支複方精油。所有計算都在你的裝置完成，生日不會上傳。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://flower4skin.com/numerology.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="花草植萃 FLOWER 4SKIN">
+<meta property="og:title" content="生命靈數計算器｜花草植萃 FLOWER 4SKIN">
+<meta property="og:description" content="輸入生日，算出你的生命靈數主數與九宮格連線，對應花草植萃的 21 支複方精油。所有計算都在你的裝置完成，生日不會上傳。">
+<meta property="og:url" content="https://flower4skin.com/numerology.html">
+<meta property="og:image" content="https://flower4skin.com/og-image.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<div class="proto-bar" role="note">
+  <span>設計示意稿 v0.1</span><span>·</span>
+  <span>計算規則依規格書草案，上線前須由品牌確認</span>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="花草植萃 FLOWER 4SKIN 首頁">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 34c0-9 5-14 13-15-1 9-6 14-13 15z" fill="#A9BAA3"/>
+        <path d="M20 34c0-9-5-14-13-15 1 9 6 14 13 15z" fill="#264B3D" opacity=".8"/>
+        <path d="M20 33V15" stroke="#264B3D" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="20" cy="10" r="4.2" fill="#B79B67"/>
+      </svg>
+      <span class="brand-text"><strong>花草植萃</strong><em>FLOWER 4SKIN</em></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主選單">
+      <a href="index.html">首頁</a>
+      <a href="courses.html">芳香學院</a>
+      <a href="numerology.html">芳香探索</a>
+      <a href="index.html#products">精油商城</a>
+      <a href="experience.html">AI 芳療與桌遊</a>
+      <a href="journal.html">芳香知識庫</a>
+      <a href="partners.html">專業合作</a>
+      <a href="about.html">關於我們</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="index.html#explore">探索我的香氣</a>
+      <a class="btn btn-solid" href="https://www.ifher31.com/" target="_blank" rel="noopener">前往商城</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="開啟選單">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 標題與說明 -->
+  <section class="nume-hero">
+    <div class="wrap">
+      <p class="eyebrow">芳香探索 ・ 生命靈數</p>
+      <h1 class="nume-title">你的生日，是一組數字；<br>也是一種氣味的方向。</h1>
+      <p class="nume-lede">輸入西元生日，算出主數與九宮格連線，看看此刻適合你的那一支複方。
+        所有計算都在你的裝置完成——<strong>生日不會上傳、不會儲存</strong>。</p>
+    </div>
+  </section>
+
+  <!-- 輸入 -->
+  <section class="nume-input-wrap">
+    <div class="wrap">
+      <form class="nume-form" id="numeForm" novalidate>
+        <div class="field">
+          <label for="birth">西元生日</label>
+          <input type="date" id="birth" name="birth" min="1900-01-01" max="2026-12-31" required
+                 aria-describedby="birthHelp">
+          <p class="hint" id="birthHelp">例：1990-05-12。不需登入，也不要求性別。</p>
+        </div>
+        <div class="field field-action">
+          <button type="submit" class="btn btn-solid btn-lg" id="calcBtn">開始計算</button>
+          <p class="hint" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+      <p class="nume-disclaimer">
+        本結果為文化與生活風格參考，不構成醫療建議；身體不適請諮詢醫師。
+        精油除薰香外請稀釋後使用，孕婦與慢性疾病者請先詢問醫師。
+      </p>
+    </div>
+  </section>
+
+  <!-- 結果 -->
+  <section class="nume-result" id="result" hidden>
+    <div class="wrap">
+      <div class="result-head">
+        <p class="eyebrow">你的生命靈數</p>
+        <h2 class="result-title" id="resultTitle">—</h2>
+      </div>
+
+      <div class="result-grid">
+        <!-- 主數卡 -->
+        <article class="num-card">
+          <p class="num-label">主數</p>
+          <p class="num-big" id="mainNum">—</p>
+          <h3 class="num-name" id="mainName">—</h3>
+          <ul class="num-traits" id="mainTraits"></ul>
+          <div class="num-product">
+            <p class="num-product-label">對應精油</p>
+            <a class="num-product-link" id="mainProduct" href="#" target="_blank" rel="noopener">—</a>
+          </div>
+        </article>
+
+        <!-- 九宮格 -->
+        <article class="grid-card">
+          <p class="num-label">九宮格</p>
+          <div class="grid9 grid9-light" id="grid9" aria-label="生日數字出現次數">
+            <span data-n="1">1</span><span data-n="2">2</span><span data-n="3">3</span>
+            <span data-n="4">4</span><span data-n="5">5</span><span data-n="6">6</span>
+            <span data-n="7">7</span><span data-n="8">8</span><span data-n="9">9</span>
+          </div>
+          <p class="grid-note" id="gridNote">—</p>
+        </article>
+      </div>
+
+      <!-- 連線 -->
+      <div class="lines-block">
+        <h3 class="lines-title">成立的連線 <span id="lineCount">0</span> 條</h3>
+        <ul class="line-list" id="lineList"></ul>
+        <div class="near-block" id="nearBlock" hidden>
+          <p class="near-title">差一個數字就成線</p>
+          <ul class="near-list" id="nearList"></ul>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn btn-ghost" id="shareBtn" type="button">下載結果圖（不含生日）</button>
+        <button class="btn btn-ghost" id="againBtn" type="button">重新計算</button>
+        <a class="btn btn-ghost" href="chakra.html">改測七脈輪</a>
+        <a class="btn btn-solid" id="shopBtn" href="https://www.ifher31.com/" target="_blank" rel="noopener">前往商城看全部</a>
+      </div>
+      <p class="fine result-fine">結果圖不含你的生日，可安心分享。計算方式：生日數字相加至 1–9（遇 11／22／33 另行標記），
+        再以九宮格判斷 12 條連線。</p>
+    </div>
+  </section>
+
+  <!-- 商品導購 -->
+  <section class="section nume-shop" id="numeShop" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">對應精油</p>
+          <h2 class="section-title">與你數字相應的複方</h2>
+        </div>
+        <p class="section-note">點擊前往 ifher31 商城，價格與庫存以商城為準。</p>
+      </div>
+      <div class="card-grid cols-4" id="shopCards"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">花草植萃 <span>FLOWER 4SKIN</span></p>
+      <p class="footer-note">益福和生醫科技股份有限公司 ・ 統編 53127816<br>
+        433 臺中市沙鹿區鹿寮里錦華街13號1樓</p>
+    </div>
+    <nav class="footer-nav" aria-label="頁尾選單">
+      <a href="index.html#products">精油商城</a>
+      <a href="courses.html">芳香學院</a>
+      <a href="numerology.html">芳香探索</a>
+      <a href="journal.html">知識庫</a>
+      <a href="partners.html">專業合作</a>
+      <a href="about.html">關於我們</a>
+    </nav>
+    <div class="footer-legal">
+      <a href="privacy.html">隱私權政策</a>
+      <a href="terms.html">使用與免責聲明</a>
+      <p class="fine">© 2026 益福和生醫科技股份有限公司</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="numerology.js"></script>
+</body>
+</html>
